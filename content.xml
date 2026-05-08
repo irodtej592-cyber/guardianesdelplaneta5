@@ -1,0 +1,1400 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260508101701TJI02D</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260508101701J9F4VM</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>GUARDIANES DEL PLANETA</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Proyecto para 5º</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Inma Rodríguez</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Vamos a realizar con el alumnado de 5º de Educación Primaria un proyecto &quot;GUARDIANES DEL PLANETA&quot;.
+Con este proyecto se pretende que el alumnado tome conciencia sobre el cuidado del medio ambiente y sepa actuar para mejorarlo.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778228149985</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mown4lu8-ekwd462o4</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>INTRODUCCIÓN</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INTRODUCCIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INTRODUCCIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>INTRODUCCIÓN</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mown4lu8-ekwd462o4</odePageId>
+      <odeBlockId>block-1778161557767-gcrcr21oa</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mown4lu8-ekwd462o4</odePageId>
+          <odeBlockId>block-1778161557767-gcrcr21oa</odeBlockId>
+          <odeIdeviceId>idevice-1778161557765-dym96wqb1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure class="exe-figure position-center" style="width: 385px; text-align: center;"><img src="{{context_path}}/content/resources/PRESENTACIÓN.jpg" width="385" height="400" alt="Nuestro planeta" />
+<figcaption class="figcaption"><a href="https://www.google.com/search?q=IMAGEN+PARA+UN+PROYECTO+DEL+PLANETA&sca_esv=8639ec9b40ab010a&source=hp&ei=75f8acODGc2LkdUPlOWiwAk&iflsig=AFdpzrgAAAAAafyl_1IK-946WAtfDtvf4lMv7To-D-so&ved=0ahUKEwiDt-OqqKeUAxXNRaQEHZSyCJgQ4dUDCBY&uact=5&oq=IMAGEN+PARA+UN+PROYECTO+DEL+PLANETA&gs_lp=Egdnd3Mtd2l6IiNJTUFHRU4gUEFSQSBVTiBQUk9ZRUNUTyBERUwgUExBTkVUQTIFECEYoAFIhXdQuw9Ys29wBngAkAEAmAGOAqABiSaqAQcxOS4xNi41uAEDyAEA-AEBmAIuoAKWKagCCsICChAAGAMYjwEY6gLCAgoQLhgDGI8BGOoCwgILEAAYgAQYsQMYgwHCAg4QLhiABBixAxjHARjRA8ICDhAAGIAEGIoFGLEDGIMBwgIIEAAYgAQYsQPCAgUQLhiABMICCxAuGIAEGMcBGK8BwgIFEAAYgATCAg4QLhiABBixAxjHARivAcICCBAuGIAEGLEDwgIGEAAYFhgewgIIEAAYFhgeGArCAggQABiABBiiBMICBxAAGIAEGA3CAgYQABgeGA3CAggQABgeGA0YCsICBRAAGO8FwgIEECEYFcICBRAhGJ8FmAMI8QVklCxiXUN2hJIHBzE3LjIzLjagB735AbIHBzExLjIzLja4B_YowgcKMS4xMS4xNy4xN8gHkgKACAE&sclient=gws-wiz#sv=CAMSXhoyKhBlLTR2aHJhTlB5a3dfSWJNMg40dmhyYU5QeWt3X0liTToOSm9yYjJtZ21MVk81Sk0gBCokCg5tQWItMzByM0Z1TTd6TRIQZS00dmhyYU5QeWt3X0liTRgAMAEYByCH8eLfA0oIEAEYASABKAE" class="author" target="_blank" rel="noopener">Pinterest</a>. <span class="license"><span class="sep">(</span><span class="custom-license">Dominio público</span><span class="sep">)</span></span></figcaption>
+</figure>
+<p style="text-align: center;"><strong>Centro de interés:</strong> nos vamos a centrar en el cuidado del medio ambiente, en conocer los principales problemas ambientales como la contaminación o el cambio climático. El alumnado investiga sus causas y consecuencias. También reflexionan sobre cómo afectan a la vida en la Tierra. Se proponen soluciones sencillas que pueden aplicar en su día a día y en su entorno más cercano. Fomenta la conciencia fonológica y el pensamiento crítico.</p>
+<p style="text-align: center;"><strong>Nivel al que va dirigido: </strong>5º de primaria (alumnos y alumnas de 10/11 años).</p>
+<p style="text-align: center;"><strong>Temporalización: </strong>La duración es de 3 semanas, divididas en 12 sesiones de 60 minutos.</p>
+<p style="text-align: center;"><strong>Materias implicadas:</strong> <em>Conocimiento del Medio</em> (se trabajan contenidos relacionados con el medio ambiente, los ecosistemas y el cuidado del planeta), <em>Lengua</em> (desarrolla la comprensión y expresión oral y escrita mediante investigaciones, exposiciones y elaboración de textos) y <em>Plástica</em> (elaboran murales, carteles o materiales reciclados).</p>
+<p style="text-align: center;"><strong>Idioma:</strong> Principalmente el castellano.</p>
+<p style="text-align: center;"><strong>Descripción: </strong>En este proyecto se pretende que el alumnado desarrolle conocimientos, habilidades y actitudes relacionadas con el cuidado del medio ambiente. a lo largo de las actividades, investigará problemas ecológicos, analizará sus causas y propondrá soluciones responsables. Además, trabajará la búsqueda y selección de información, la expresión escrita y oral y el trabajo en equipo. Se fomentará el pensamiento crítico y la conciencia ecológica. Todo este aprendizaje se plasmará en la elaboración de una<strong> revista digital, </strong>donde recogerán artículos, consejos, entrevistas y propuestas para cuidar el planeta.</p>
+<p style="text-align: center;"><strong>Justificación: </strong>El proyecto <em><strong>"Guardianes del Planeta"</strong></em> surge de la necesidad de concienciar al alumnado sobre la importancia del cuidado del medio ambiente en la sociedad actual. </p>
+<p style="text-align: center;">Además, fomenta un aprendizaje activo y participativo, en el que el alumnado investiga, reflexiona y propone soluciones a problemas reales. La elaboración de una revista digital como producto final favorece la integración de distintas áreas del currículo y el desarrollo de competencias clave, especialmente la competencia lingüística y la competencia social y cívica.</p>
+<p style="text-align: center;">Por otro lado, se promueve le trabajo cooperativo, la autonomía y el pensamiento crítico, aspectos esenciales en la educación actual. Asimismo, el proyecto contribuye a formar ciudadanos comprometidos con el desarrollo sostenible. en definitiva, se trata de una propuesta didáctica motivadora, interdisciplinar y orientada a la acción, que da sentido al aprendizaje y lo conecta con la vida cotidiana del alumnado.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778161557765-dym96wqb1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure position-center\" style=\"width: 385px; text-align: center;\"><img src=\"{{context_path}}/content/resources/PRESENTACIÓN.jpg\" width=\"385\" height=\"400\" alt=\"Nuestro planeta\" />\n<figcaption class=\"figcaption\"><a href=\"https://www.google.com/search?q=IMAGEN+PARA+UN+PROYECTO+DEL+PLANETA&sca_esv=8639ec9b40ab010a&source=hp&ei=75f8acODGc2LkdUPlOWiwAk&iflsig=AFdpzrgAAAAAafyl_1IK-946WAtfDtvf4lMv7To-D-so&ved=0ahUKEwiDt-OqqKeUAxXNRaQEHZSyCJgQ4dUDCBY&uact=5&oq=IMAGEN+PARA+UN+PROYECTO+DEL+PLANETA&gs_lp=Egdnd3Mtd2l6IiNJTUFHRU4gUEFSQSBVTiBQUk9ZRUNUTyBERUwgUExBTkVUQTIFECEYoAFIhXdQuw9Ys29wBngAkAEAmAGOAqABiSaqAQcxOS4xNi41uAEDyAEA-AEBmAIuoAKWKagCCsICChAAGAMYjwEY6gLCAgoQLhgDGI8BGOoCwgILEAAYgAQYsQMYgwHCAg4QLhiABBixAxjHARjRA8ICDhAAGIAEGIoFGLEDGIMBwgIIEAAYgAQYsQPCAgUQLhiABMICCxAuGIAEGMcBGK8BwgIFEAAYgATCAg4QLhiABBixAxjHARivAcICCBAuGIAEGLEDwgIGEAAYFhgewgIIEAAYFhgeGArCAggQABiABBiiBMICBxAAGIAEGA3CAgYQABgeGA3CAggQABgeGA0YCsICBRAAGO8FwgIEECEYFcICBRAhGJ8FmAMI8QVklCxiXUN2hJIHBzE3LjIzLjagB735AbIHBzExLjIzLja4B_YowgcKMS4xMS4xNy4xN8gHkgKACAE&sclient=gws-wiz#sv=CAMSXhoyKhBlLTR2aHJhTlB5a3dfSWJNMg40dmhyYU5QeWt3X0liTToOSm9yYjJtZ21MVk81Sk0gBCokCg5tQWItMzByM0Z1TTd6TRIQZS00dmhyYU5QeWt3X0liTRgAMAEYByCH8eLfA0oIEAEYASABKAE\" class=\"author\" target=\"_blank\" rel=\"noopener\">Pinterest</a>. <span class=\"license\"><span class=\"sep\">(</span><span class=\"custom-license\">Dominio público</span><span class=\"sep\">)</span></span></figcaption>\n</figure>\n<p style=\"text-align: center;\"><strong>Centro de interés:</strong> nos vamos a centrar en el cuidado del medio ambiente, en conocer los principales problemas ambientales como la contaminación o el cambio climático. El alumnado investiga sus causas y consecuencias. También reflexionan sobre cómo afectan a la vida en la Tierra. Se proponen soluciones sencillas que pueden aplicar en su día a día y en su entorno más cercano. Fomenta la conciencia fonológica y el pensamiento crítico.</p>\n<p style=\"text-align: center;\"><strong>Nivel al que va dirigido: </strong>5º de primaria (alumnos y alumnas de 10/11 años).</p>\n<p style=\"text-align: center;\"><strong>Temporalización: </strong>La duración es de 3 semanas, divididas en 12 sesiones de 60 minutos.</p>\n<p style=\"text-align: center;\"><strong>Materias implicadas:</strong> <em>Conocimiento del Medio</em> (se trabajan contenidos relacionados con el medio ambiente, los ecosistemas y el cuidado del planeta), <em>Lengua</em> (desarrolla la comprensión y expresión oral y escrita mediante investigaciones, exposiciones y elaboración de textos) y <em>Plástica</em> (elaboran murales, carteles o materiales reciclados).</p>\n<p style=\"text-align: center;\"><strong>Idioma:</strong> Principalmente el castellano.</p>\n<p style=\"text-align: center;\"><strong>Descripción: </strong>En este proyecto se pretende que el alumnado desarrolle conocimientos, habilidades y actitudes relacionadas con el cuidado del medio ambiente. a lo largo de las actividades, investigará problemas ecológicos, analizará sus causas y propondrá soluciones responsables. Además, trabajará la búsqueda y selección de información, la expresión escrita y oral y el trabajo en equipo. Se fomentará el pensamiento crítico y la conciencia ecológica. Todo este aprendizaje se plasmará en la elaboración de una<strong> revista digital, </strong>donde recogerán artículos, consejos, entrevistas y propuestas para cuidar el planeta.</p>\n<p style=\"text-align: center;\"><strong>Justificación: </strong>El proyecto <em><strong>\"Guardianes del Planeta\"</strong></em> surge de la necesidad de concienciar al alumnado sobre la importancia del cuidado del medio ambiente en la sociedad actual. </p>\n<p style=\"text-align: center;\">Además, fomenta un aprendizaje activo y participativo, en el que el alumnado investiga, reflexiona y propone soluciones a problemas reales. La elaboración de una revista digital como producto final favorece la integración de distintas áreas del currículo y el desarrollo de competencias clave, especialmente la competencia lingüística y la competencia social y cívica.</p>\n<p style=\"text-align: center;\">Por otro lado, se promueve le trabajo cooperativo, la autonomía y el pensamiento crítico, aspectos esenciales en la educación actual. Asimismo, el proyecto contribuye a formar ciudadanos comprometidos con el desarrollo sostenible. en definitiva, se trata de una propuesta didáctica motivadora, interdisciplinar y orientada a la acción, que da sentido al aprendizaje y lo conecta con la vida cotidiana del alumnado.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mown4lug-imtwyguuo</odePageId>
+  <odeParentPageId>page-mown4lu8-ekwd462o4</odeParentPageId>
+  <pageName>Seguridad en Internet</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Seguridad en Internet</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Seguridad en Internet</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mown4lug-imtwyguuo</odePageId>
+      <odeBlockId>block-1778164689439-uub20xh4n</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mown4lug-imtwyguuo</odePageId>
+          <odeBlockId>block-1778164689439-uub20xh4n</odeBlockId>
+          <odeIdeviceId>idevice-1778164689436-bm2oj2zoy</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure class="exe-figure position-center" style="width: 1078px;"><img src="{{context_path}}/content/resources/PROTECCIÓN DATOS PERSONALES.jpeg" width="1078" height="1459" alt="Protección datos personales" />
+<figcaption class="figcaption"><span class="author">Inma Rodríguez</span>. <span class="license"><span class="sep">(</span><span class="custom-license">Dominio público</span><span class="sep">)</span></span></figcaption>
+</figure>
+<p></p>
+<p><br /></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778164689436-bm2oj2zoy","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure position-center\" style=\"width: 1078px;\"><img src=\"{{context_path}}/content/resources/PROTECCIÓN DATOS PERSONALES.jpeg\" width=\"1078\" height=\"1459\" alt=\"Protección datos personales\" />\n<figcaption class=\"figcaption\"><span class=\"author\">Inma Rodríguez</span>. <span class=\"license\"><span class=\"sep\">(</span><span class=\"custom-license\">Dominio público</span><span class=\"sep\">)</span></span></figcaption>\n</figure>\n<p></p>\n<p><br /></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mown4luh-ahtl8egag</odePageId>
+  <odeParentPageId>page-mown4lu8-ekwd462o4</odeParentPageId>
+  <pageName>Descripción del producto final</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción del producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción del producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mown4luh-ahtl8egag</odePageId>
+      <odeBlockId>block-1778165140008-51anp2prk</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mown4luh-ahtl8egag</odePageId>
+          <odeBlockId>block-1778165140008-51anp2prk</odeBlockId>
+          <odeIdeviceId>idevice-1778165140002-q89ix2egj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El producto final de mi proyecto "Guardianes del Planeta" es una revista digital y para ello vamos a realizarlo con CANVA. Mi alumnado de 5º de primaria va a trabajar en equipos y cada uno se adentrará en una parte de la revista. </p>
+<p>- Artículo</p>
+<p>- Consejo</p>
+<p>- Entrevista</p>
+<p>- Propuestas</p>
+<p>La elección de CANVA como herramienta para la elaboración de la revista se fundamenta en varios aspectos claves relacionados con su funcionalidad, el contexto educativo y las características del alumnado.</p>
+<figure class="exe-figure position-center" style="width: 350px;"><img src="{{context_path}}/content/resources/canva-transparent-icon-free-png.jpeg" width="350" height="350" alt="CANVA" />
+<figcaption class="figcaption"><a href="https://www.google.com/search?q=IMAGEN+DE+CANVA&sca_esv=8639ec9b40ab010a&source=hp&ei=1Kb8aZiTCdKTkdUP7Jeg2Qs&iflsig=AFdpzrgAAAAAafy05Pf3BgGBnOLsg75x04f8nd_wRPzJ&ved=0ahUKEwiYzerEtqeUAxXSSaQEHewLKLsQ4dUDCBY&uact=5&oq=IMAGEN+DE+CANVA&gs_lp=Egdnd3Mtd2l6Ig9JTUFHRU4gREUgQ0FOVkEyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyCBAAGIAEGKIESPofUABYwBdwAHgAkAEAmAFqoAGaCqoBBDEzLjK4AQPIAQD4AQGYAg-gAs8LwgILEAAYgAQYsQMYgwHCAg4QLhiABBixAxjHARjRA8ICDhAAGIAEGIoFGLEDGIMBwgIIEAAYgAQYsQPCAgUQLhiABMICCxAuGIAEGMcBGK8BwgIOEC4YgAQYsQMYxwEYrwHCAggQLhiABBixA5gDAJIHBDEwLjWgB9VmsgcEMTAuNbgHzwvCBwcwLjEuNS45yAeEAYAIAQ&sclient=gws-wiz#sv=CAMSZxowKg4ycGR4Z3JTUVBFMGl5TTIOMnBkeGdyU1FQRTBpeU06Dk10b2JMYjNvRjhPQzNNIAQqLwobXzJhYjhhZjNxS2Z1QTl1OFA0YkRwMlFZXzU2Eg4ycGR4Z3JTUVBFMGl5TRgAMAEYByCSppT_BUoIEAEYASABKAE" class="author" target="_blank" rel="noopener">Vecteezy</a>. <span class="license"><span class="sep">(</span><span class="custom-license">Dominio público</span><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778165140002-q89ix2egj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El producto final de mi proyecto \"Guardianes del Planeta\" es una revista digital y para ello vamos a realizarlo con CANVA. Mi alumnado de 5º de primaria va a trabajar en equipos y cada uno se adentrará en una parte de la revista. </p>\n<p>- Artículo</p>\n<p>- Consejo</p>\n<p>- Entrevista</p>\n<p>- Propuestas</p>\n<p>La elección de CANVA como herramienta para la elaboración de la revista se fundamenta en varios aspectos claves relacionados con su funcionalidad, el contexto educativo y las características del alumnado.</p>\n<figure class=\"exe-figure position-center\" style=\"width: 350px;\"><img src=\"{{context_path}}/content/resources/canva-transparent-icon-free-png.jpeg\" width=\"350\" height=\"350\" alt=\"CANVA\" />\n<figcaption class=\"figcaption\"><a href=\"https://www.google.com/search?q=IMAGEN+DE+CANVA&sca_esv=8639ec9b40ab010a&source=hp&ei=1Kb8aZiTCdKTkdUP7Jeg2Qs&iflsig=AFdpzrgAAAAAafy05Pf3BgGBnOLsg75x04f8nd_wRPzJ&ved=0ahUKEwiYzerEtqeUAxXSSaQEHewLKLsQ4dUDCBY&uact=5&oq=IMAGEN+DE+CANVA&gs_lp=Egdnd3Mtd2l6Ig9JTUFHRU4gREUgQ0FOVkEyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyCBAAGIAEGKIESPofUABYwBdwAHgAkAEAmAFqoAGaCqoBBDEzLjK4AQPIAQD4AQGYAg-gAs8LwgILEAAYgAQYsQMYgwHCAg4QLhiABBixAxjHARjRA8ICDhAAGIAEGIoFGLEDGIMBwgIIEAAYgAQYsQPCAgUQLhiABMICCxAuGIAEGMcBGK8BwgIOEC4YgAQYsQMYxwEYrwHCAggQLhiABBixA5gDAJIHBDEwLjWgB9VmsgcEMTAuNbgHzwvCBwcwLjEuNS45yAeEAYAIAQ&sclient=gws-wiz#sv=CAMSZxowKg4ycGR4Z3JTUVBFMGl5TTIOMnBkeGdyU1FQRTBpeU06Dk10b2JMYjNvRjhPQzNNIAQqLwobXzJhYjhhZjNxS2Z1QTl1OFA0YkRwMlFZXzU2Eg4ycGR4Z3JTUVBFMGl5TRgAMAEYByCSppT_BUoIEAEYASABKAE\" class=\"author\" target=\"_blank\" rel=\"noopener\">Vecteezy</a>. <span class=\"license\"><span class=\"sep\">(</span><span class=\"custom-license\">Dominio público</span><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mown4luj-u1i6vncwy</odePageId>
+  <odeParentPageId>page-mown4lu8-ekwd462o4</odeParentPageId>
+  <pageName>Curación de contenidos</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de contenidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de contenidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mown4luj-u1i6vncwy</odePageId>
+      <odeBlockId>block-1778166178234-dxc9veana</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mown4luj-u1i6vncwy</odePageId>
+          <odeBlockId>block-1778166178234-dxc9veana</odeBlockId>
+          <odeIdeviceId>idevice-1778166178227-fkm8kodfh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Os presentamos dos herramientas para consultar en forma de paneles TIC.</p>
+<p style="text-align: center;">1. Symbaloo para docentes</p>
+<p style="text-align: center;"><img src="{{context_path}}/content/resources/d03bb333-3286-437b-85a9-078fec9d45ef.jfif" width="423" height="238" alt="Symbaloo" /></p>
+<p style="text-align: center;">2. Padlet para alumnado</p>
+<p style="text-align: center;"><img src="{{context_path}}/content/resources/d03bb333-3286-437b-85a9-078fec9d45ef.jfif" width="420" height="236" alt="Padlet" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778166178227-fkm8kodfh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Os presentamos dos herramientas para consultar en forma de paneles TIC.</p>\n<p style=\"text-align: center;\">1. Symbaloo para docentes</p>\n<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/d03bb333-3286-437b-85a9-078fec9d45ef.jfif\" width=\"423\" height=\"238\" alt=\"Symbaloo\" /></p>\n<p style=\"text-align: center;\">2. Padlet para alumnado</p>\n<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/d03bb333-3286-437b-85a9-078fec9d45ef.jfif\" width=\"420\" height=\"236\" alt=\"Padlet\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mown4lul-ncwupqf3j</odePageId>
+  <odeParentPageId>page-mown4luj-u1i6vncwy</odeParentPageId>
+  <pageName>Symbaloo para docentes</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Symbaloo para docentes</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Symbaloo para docentes</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mown4lul-ncwupqf3j</odePageId>
+      <odeBlockId>block-1778166637153-yyu1zrsoc</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mown4lul-ncwupqf3j</odePageId>
+          <odeBlockId>block-1778166637153-yyu1zrsoc</odeBlockId>
+          <odeIdeviceId>idevice-1778166637151-t3pu5v982</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://www.symbaloo.com/shared/AAAAAbEylp0AA41-5ENFbQ==" title="">https://www.symbaloo.com/shared/AAAAAbEylp0AA41-5ENFbQ==</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778166637151-t3pu5v982","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://www.symbaloo.com/shared/AAAAAbEylp0AA41-5ENFbQ==\" title=\"\">https://www.symbaloo.com/shared/AAAAAbEylp0AA41-5ENFbQ==</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mown4lum-0139fk95g</odePageId>
+  <odeParentPageId>page-mown4luj-u1i6vncwy</odeParentPageId>
+  <pageName>Padlet para alumando</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Padlet para alumando</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Padlet para alumando</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mown4lum-0139fk95g</odePageId>
+      <odeBlockId>block-1778166580617-s3rcteysu</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mown4lum-0139fk95g</odePageId>
+          <odeBlockId>block-1778166580617-s3rcteysu</odeBlockId>
+          <odeIdeviceId>idevice-1778166580611-dyhqs2en5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://padlet.com/irodtej592/guardianes-del-planeta-g2ze6u48if2t21s1" title="">https://padlet.com/irodtej592/guardianes-del-planeta-g2ze6u48if2t21s1</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778166580611-dyhqs2en5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://padlet.com/irodtej592/guardianes-del-planeta-g2ze6u48if2t21s1\" title=\"\">https://padlet.com/irodtej592/guardianes-del-planeta-g2ze6u48if2t21s1</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mown4lun-aojeparqn</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>GUÍA DIDÁCTICA</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mown4lun-aojeparqn</odePageId>
+      <odeBlockId>block-1778167036963-xypxu3cws</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mown4lun-aojeparqn</odePageId>
+          <odeBlockId>block-1778167036963-xypxu3cws</odeBlockId>
+          <odeIdeviceId>idevice-1778167036962-uwv3up9ph</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Actividades y tareas que se van a trabajar para realizar el proyecto:</p>
+<p>1. Lluvia de ideas</p>
+<p>2. Vídeo y debate</p>
+<p>3. Investigación</p>
+<p>4. Ficha de investigación</p>
+<p>5. Lectura y comprensión</p>
+<p>6. Eslóganes ecológicos</p>
+<p>7. Creación de carteles</p>
+<p>8. Hábitos sostenibles</p>
+<p>9. Análisis de resultados</p>
+<p>10. Redacción de artículos</p>
+<p>11. Maquetación de la revista</p>
+<p>12. Exposición</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778167036962-uwv3up9ph","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Actividades y tareas que se van a trabajar para realizar el proyecto:</p>\n<p>1. Lluvia de ideas</p>\n<p>2. Vídeo y debate</p>\n<p>3. Investigación</p>\n<p>4. Ficha de investigación</p>\n<p>5. Lectura y comprensión</p>\n<p>6. Eslóganes ecológicos</p>\n<p>7. Creación de carteles</p>\n<p>8. Hábitos sostenibles</p>\n<p>9. Análisis de resultados</p>\n<p>10. Redacción de artículos</p>\n<p>11. Maquetación de la revista</p>\n<p>12. Exposición</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mown4luq-skvqg1n58</odePageId>
+  <odeParentPageId>page-mown4lun-aojeparqn</odeParentPageId>
+  <pageName>Línea temporal de actividades</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal de actividades</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal de actividades</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mown4luq-skvqg1n58</odePageId>
+      <odeBlockId>block-1778167300049-24drarehf</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mown4luq-skvqg1n58</odePageId>
+          <odeBlockId>block-1778167300049-24drarehf</odeBlockId>
+          <odeIdeviceId>idevice-1778167300047-ki285m1sk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Se muestra la línea temporal de actividades que va a realizar el alumnado.</p>
+<figure class="exe-figure position-center" style="width: 1055px;"><img src="{{context_path}}/content/resources/WhatsApp Image 2026-05-07 at 17.24.02.jpeg" width="1055" height="1491" alt="Línea temporal" />
+<figcaption class="figcaption"><span class="author">Inma Rodríguez</span>. <span class="license"><span class="sep">(</span><span class="custom-license">Dominio público</span><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778167300047-ki285m1sk","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Se muestra la línea temporal de actividades que va a realizar el alumnado.</p>\n<figure class=\"exe-figure position-center\" style=\"width: 1055px;\"><img src=\"{{context_path}}/content/resources/WhatsApp Image 2026-05-07 at 17.24.02.jpeg\" width=\"1055\" height=\"1491\" alt=\"Línea temporal\" />\n<figcaption class=\"figcaption\"><span class=\"author\">Inma Rodríguez</span>. <span class=\"license\"><span class=\"sep\">(</span><span class=\"custom-license\">Dominio público</span><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mown4lur-elfldeecq</odePageId>
+  <odeParentPageId>page-mown4lun-aojeparqn</odeParentPageId>
+  <pageName>Actividades y criterios de evaluación</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades y criterios de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades y criterios de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mown4lur-elfldeecq</odePageId>
+      <odeBlockId>block-1778167828327-gnx2sfwud</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mown4lur-elfldeecq</odePageId>
+          <odeBlockId>block-1778167828327-gnx2sfwud</odeBlockId>
+          <odeIdeviceId>idevice-1778167828324-r2s4zdpna</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Relación de las tareas con los criterios de evaluación. </p>
+<p><a href="https://drive.google.com/file/d/1jo9H-PdQ86gMP0_HAD8dmL_uTlIeErbo/view?usp=sharing" title="">https://drive.google.com/file/d/1jo9H-PdQ86gMP0_HAD8dmL_uTlIeErbo/view?usp=sharing</a></p>
+<p><embed width="600" height="300" src="{{context_path}}/content/resources/CRITERIOS DE EVALUACIÓN.pdf" type="application/pdf"></embed></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778167828324-r2s4zdpna","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Relación de las tareas con los criterios de evaluación. </p>\n<p><a href=\"https://drive.google.com/file/d/1jo9H-PdQ86gMP0_HAD8dmL_uTlIeErbo/view?usp=sharing\" title=\"\">https://drive.google.com/file/d/1jo9H-PdQ86gMP0_HAD8dmL_uTlIeErbo/view?usp=sharing</a></p>\n<p><embed width=\"600\" height=\"300\" src=\"{{context_path}}/content/resources/CRITERIOS DE EVALUACIÓN.pdf\" type=\"application/pdf\"></embed></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mown4lus-67uc31e3c</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>EVALUACIÓN</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>EVALUACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>EVALUACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mown4lus-67uc31e3c</odePageId>
+      <odeBlockId>block-1778169811212-vce3v76ti</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mown4lus-67uc31e3c</odePageId>
+          <odeBlockId>block-1778169811212-vce3v76ti</odeBlockId>
+          <odeIdeviceId>idevice-1778169811210-1ztt8bce5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">En mi proyecto "Guardianes del Planeta" se van a llevar a cabo con el alumnado 12 tareas que se trabajarán, debido a su estrecha relación, con las áreas de Lengua, Conocimiento del Medio y Plástica. </p>
+<p style="text-align: justify;">La <strong>evaluación</strong> es un proceso que nos permite comprobar<strong> qué hemos aprendido, cómo hemos trabajado y qué podemos mejorar</strong> y para ellos se van a utilizar instrumentos de evaluación, entre los que destacamos:</p>
+<p style="text-align: justify;">- <strong>Rúbrica</strong> de evaluación del docente.</p>
+<figure class="exe-figure position-center" style="width: 564px;"><img src="{{context_path}}/content/resources/WhatsApp Image 2026-05-07 at 18.13.09.jpeg" width="564" height="386" alt="Rúbrica" />
+<figcaption class="figcaption"><span class="author">Inma Rodríguez</span>. <span class="license"><span class="sep">(</span><span class="custom-license">Dominio público</span><span class="sep">)</span></span></figcaption>
+</figure>
+<p style="text-align: justify;">- <strong>Diario de aprendizaje</strong> del alumnado.</p>
+<p style="text-align: justify;"><embed width="600" height="300" src="{{context_path}}/content/resources/DIARIO DE APRENDIZAJE.pdf" type="application/pdf"></embed></p>
+<p style="text-align: justify;">Estos instrumentos permiten recoger información tanto del proceso como del resultado final.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778169811210-1ztt8bce5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">En mi proyecto \"Guardianes del Planeta\" se van a llevar a cabo con el alumnado 12 tareas que se trabajarán, debido a su estrecha relación, con las áreas de Lengua, Conocimiento del Medio y Plástica. </p>\n<p style=\"text-align: justify;\">La <strong>evaluación</strong> es un proceso que nos permite comprobar<strong> qué hemos aprendido, cómo hemos trabajado y qué podemos mejorar</strong> y para ellos se van a utilizar instrumentos de evaluación, entre los que destacamos:</p>\n<p style=\"text-align: justify;\">- <strong>Rúbrica</strong> de evaluación del docente.</p>\n<figure class=\"exe-figure position-center\" style=\"width: 564px;\"><img src=\"{{context_path}}/content/resources/WhatsApp Image 2026-05-07 at 18.13.09.jpeg\" width=\"564\" height=\"386\" alt=\"Rúbrica\" />\n<figcaption class=\"figcaption\"><span class=\"author\">Inma Rodríguez</span>. <span class=\"license\"><span class=\"sep\">(</span><span class=\"custom-license\">Dominio público</span><span class=\"sep\">)</span></span></figcaption>\n</figure>\n<p style=\"text-align: justify;\">- <strong>Diario de aprendizaje</strong> del alumnado.</p>\n<p style=\"text-align: justify;\"><embed width=\"600\" height=\"300\" src=\"{{context_path}}/content/resources/DIARIO DE APRENDIZAJE.pdf\" type=\"application/pdf\"></embed></p>\n<p style=\"text-align: justify;\">Estos instrumentos permiten recoger información tanto del proceso como del resultado final.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mown4lut-ozb9tkcgt</odePageId>
+  <odeParentPageId>page-mown4lus-67uc31e3c</odeParentPageId>
+  <pageName>Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mown4lut-ozb9tkcgt</odePageId>
+      <odeBlockId>block-1778176632373-1pvwimlwu</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mown4lut-ozb9tkcgt</odePageId>
+          <odeBlockId>block-1778176632373-1pvwimlwu</odeBlockId>
+          <odeIdeviceId>idevice-1778176632371-jbmc0zr48</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><strong>1. RÚBRICA DE EVALUACIÓN</strong></p>
+<p><br />La rúbrica permite evaluar de manera objetiva y transparente. El alumnado sabe<br />desde el inicio qué se espera de ellos, lo que mejora su implicación y<br />orientación durante el proyecto.<br />🧩 <strong>¿En qué tareas voy a utilizar la rúbrica?</strong><br />La voy a usar en varias fases del proyecto, no solo al final:<br />● Investigación inicial<br />(búsqueda de información sobre medio ambiente, reciclaje, cambio<br />climático...)<br />● Trabajo en grupo<br />(cómo colaboran, reparto de tareas, respeto, responsabilidad)<br />● Elaboración del producto final<br />(murales, presentaciones, campañas ecológicas...)<br />● Exposición oral<br />(claridad al hablar, uso de vocabulario, expresión corporal)<br />● Acciones prácticas<br />(por ejemplo: campañas de reciclaje en el colegio o propuestas<br />ecológicas)<br />🔍 <strong>¿Qué aspectos me permite valorar?</strong></p>
+<p>La rúbrica me ayuda a evaluar tanto conocimientos como habilidades y<br />actitudes:<br />📚 <em>Conocimientos</em><br />● Comprensión de problemas ambientales<br />● Uso correcto de conceptos (reciclaje, sostenibilidad, contaminación...)<br />🧠 <em>Habilidades</em><br />● Búsqueda y selección de información<br />● Creatividad en las propuestas<br />● Comunicación oral y escrita<br />🤝 <em>Actitudes</em><br />● Trabajo en equipo<br />● Responsabilidad<br />● Compromiso con el cuidado del planeta<br />🎯 <em>Competencias clave</em><br />● Competencia en comunicación lingüística<br />● Competencia social y cívica<br />● Competencia en aprender a aprender<br />● Conciencia ecológica<br />📍 <strong>¿Dónde la va a utilizar?</strong><br />Puedes usar la rúbrica en distintos momentos y contextos:<br />● En el aula → durante el trabajo diario y en actividades grupales.<br />● En presentaciones → mientras exponen sus proyectos.<br />📊 <strong>¿Para qué te sirven los datos de la rúbrica?</strong><br />Los datos que obtienes son muy útiles:<br />● Para evaluar de forma objetiva<br />● Para detectar dificultades<br />● Para mejorar mi enseñanza<br />● Para dar feedback claro al alumnado<br />● Para informar a las familias</p>
+<p>● Para fomentar la reflexión del alumnado</p>
+<p style="text-align: center;"><strong>2. Diario de aprendizaje</strong></p>
+<p><br />Este instrumento es muy potente, porque permite ver el proceso interno del<br />alumnado: cómo piensa, cómo aprende y cómo evoluciona.<br />🧩<strong> ¿En qué tareas puedo usar el diario de aprendizaje?</strong><br />El diario no se limita a una actividad concreta, sino que acompaña todo el<br />proyecto:<br />● Inicio del proyecto<br />(qué saben sobre el medio ambiente, ideas previas, expectativas)<br />● Investigación<br />(qué descubren, qué les sorprende, dudas que les surgen)<br />● Trabajo en grupo<br />(cómo se organizan, dificultades, acuerdos, conflictos)<br />● Desarrollo del producto final<br />(decisiones que toman, cambios que realizan, por qué)<br />● Después de exposiciones o actividades<br />(qué han aprendido, qué mejorarían)<br />● Cierre del proyecto<br />(reflexión final sobre lo aprendido y su compromiso con el planeta)<br />🔍 <strong>¿Qué aspectos me permite valorar?</strong><br />El diario me da acceso a aspectos que otros instrumentos no muestran<br />fácilmente:<br />🧠 <em>Procesos cognitivos</em><br />● Comprensión de contenidos<br />● Capacidad de reflexión<br />● Conexión entre ideas<br />📈 <em>Evolución del aprendizaje</em><br />● Cómo pasan de ideas iniciales a conocimientos más elaborados<br />● Cambios en su forma de pensar</p>
+<p>🧩<strong> </strong><em>Metacognición</em><br />● Si son conscientes de cómo aprenden<br />● Estrategias que utilizan<br />● Dificultades que identifican<br />💬 <em>Expresión personal</em><br />● Capacidad de explicar lo aprendido con sus palabras<br />● Uso del lenguaje<br />🌱 <em>Actitudes y valores</em><br />● Sensibilidad ambiental<br />● Implicación en el proyecto<br />● Interés y motivación<br />📍 <strong>¿Dónde lo voy a utilizar?</strong><br />● Rutinas de aula (5–10 minutos al final de la clase)<br />● Momentos de evaluación formativa<br />📊 <strong>¿Para qué me sirven los datos del diario?</strong><br />La información del diario es cualitativa, pero muy valiosa:<br />● Para entender cómo aprende cada alumno/a<br />● Para detectar dificultades ocultas<br />● Para personalizar la enseñanza<br />● Para fomentar la autorregulación<br />● Para evaluar el proceso, no solo el resultado<br />● Para mejorar la práctica docente</p>
+<p style="text-align: center;"><strong>CONCLUSIÓN</strong><br />Combinar estos instrumentos me parece muy potente, juntos ofrecen una<br />evaluación más completa, formativa y coherente para un proyecto competencial<br />como “Guardianes del planeta”</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778176632371-jbmc0zr48","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><strong>1. RÚBRICA DE EVALUACIÓN</strong></p>\n<p><br />La rúbrica permite evaluar de manera objetiva y transparente. El alumnado sabe<br />desde el inicio qué se espera de ellos, lo que mejora su implicación y<br />orientación durante el proyecto.<br />🧩 <strong>¿En qué tareas voy a utilizar la rúbrica?</strong><br />La voy a usar en varias fases del proyecto, no solo al final:<br />● Investigación inicial<br />(búsqueda de información sobre medio ambiente, reciclaje, cambio<br />climático...)<br />● Trabajo en grupo<br />(cómo colaboran, reparto de tareas, respeto, responsabilidad)<br />● Elaboración del producto final<br />(murales, presentaciones, campañas ecológicas...)<br />● Exposición oral<br />(claridad al hablar, uso de vocabulario, expresión corporal)<br />● Acciones prácticas<br />(por ejemplo: campañas de reciclaje en el colegio o propuestas<br />ecológicas)<br />🔍 <strong>¿Qué aspectos me permite valorar?</strong></p>\n<p>La rúbrica me ayuda a evaluar tanto conocimientos como habilidades y<br />actitudes:<br />📚 <em>Conocimientos</em><br />● Comprensión de problemas ambientales<br />● Uso correcto de conceptos (reciclaje, sostenibilidad, contaminación...)<br />🧠 <em>Habilidades</em><br />● Búsqueda y selección de información<br />● Creatividad en las propuestas<br />● Comunicación oral y escrita<br />🤝 <em>Actitudes</em><br />● Trabajo en equipo<br />● Responsabilidad<br />● Compromiso con el cuidado del planeta<br />🎯 <em>Competencias clave</em><br />● Competencia en comunicación lingüística<br />● Competencia social y cívica<br />● Competencia en aprender a aprender<br />● Conciencia ecológica<br />📍 <strong>¿Dónde la va a utilizar?</strong><br />Puedes usar la rúbrica en distintos momentos y contextos:<br />● En el aula → durante el trabajo diario y en actividades grupales.<br />● En presentaciones → mientras exponen sus proyectos.<br />📊 <strong>¿Para qué te sirven los datos de la rúbrica?</strong><br />Los datos que obtienes son muy útiles:<br />● Para evaluar de forma objetiva<br />● Para detectar dificultades<br />● Para mejorar mi enseñanza<br />● Para dar feedback claro al alumnado<br />● Para informar a las familias</p>\n<p>● Para fomentar la reflexión del alumnado</p>\n<p style=\"text-align: center;\"><strong>2. Diario de aprendizaje</strong></p>\n<p><br />Este instrumento es muy potente, porque permite ver el proceso interno del<br />alumnado: cómo piensa, cómo aprende y cómo evoluciona.<br />🧩<strong> ¿En qué tareas puedo usar el diario de aprendizaje?</strong><br />El diario no se limita a una actividad concreta, sino que acompaña todo el<br />proyecto:<br />● Inicio del proyecto<br />(qué saben sobre el medio ambiente, ideas previas, expectativas)<br />● Investigación<br />(qué descubren, qué les sorprende, dudas que les surgen)<br />● Trabajo en grupo<br />(cómo se organizan, dificultades, acuerdos, conflictos)<br />● Desarrollo del producto final<br />(decisiones que toman, cambios que realizan, por qué)<br />● Después de exposiciones o actividades<br />(qué han aprendido, qué mejorarían)<br />● Cierre del proyecto<br />(reflexión final sobre lo aprendido y su compromiso con el planeta)<br />🔍 <strong>¿Qué aspectos me permite valorar?</strong><br />El diario me da acceso a aspectos que otros instrumentos no muestran<br />fácilmente:<br />🧠 <em>Procesos cognitivos</em><br />● Comprensión de contenidos<br />● Capacidad de reflexión<br />● Conexión entre ideas<br />📈 <em>Evolución del aprendizaje</em><br />● Cómo pasan de ideas iniciales a conocimientos más elaborados<br />● Cambios en su forma de pensar</p>\n<p>🧩<strong> </strong><em>Metacognición</em><br />● Si son conscientes de cómo aprenden<br />● Estrategias que utilizan<br />● Dificultades que identifican<br />💬 <em>Expresión personal</em><br />● Capacidad de explicar lo aprendido con sus palabras<br />● Uso del lenguaje<br />🌱 <em>Actitudes y valores</em><br />● Sensibilidad ambiental<br />● Implicación en el proyecto<br />● Interés y motivación<br />📍 <strong>¿Dónde lo voy a utilizar?</strong><br />● Rutinas de aula (5–10 minutos al final de la clase)<br />● Momentos de evaluación formativa<br />📊 <strong>¿Para qué me sirven los datos del diario?</strong><br />La información del diario es cualitativa, pero muy valiosa:<br />● Para entender cómo aprende cada alumno/a<br />● Para detectar dificultades ocultas<br />● Para personalizar la enseñanza<br />● Para fomentar la autorregulación<br />● Para evaluar el proceso, no solo el resultado<br />● Para mejorar la práctica docente</p>\n<p style=\"text-align: center;\"><strong>CONCLUSIÓN</strong><br />Combinar estos instrumentos me parece muy potente, juntos ofrecen una<br />evaluación más completa, formativa y coherente para un proyecto competencial<br />como “Guardianes del planeta”</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mown4luu-p3ihbx0o2</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>DESPEDIDA</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>DESPEDIDA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>DESPEDIDA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mown4luu-p3ihbx0o2</odePageId>
+      <odeBlockId>block-1778175496371-zq2292egz</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mown4luu-p3ihbx0o2</odePageId>
+          <odeBlockId>block-1778175496371-zq2292egz</odeBlockId>
+          <odeIdeviceId>idevice-1778175496370-eohypucud</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure class="exe-figure position-center" style="width: 1054px;"><img src="{{context_path}}/content/resources/WhatsApp Image 2026-05-07 at 19.07.23.jpeg" width="1054" height="1492" alt="Despedida" />
+<figcaption class="figcaption"><span class="author">Inma Rodríguez</span>. <span class="license"><span class="sep">(</span><span class="custom-license">Dominio público</span><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778175496370-eohypucud","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure position-center\" style=\"width: 1054px;\"><img src=\"{{context_path}}/content/resources/WhatsApp Image 2026-05-07 at 19.07.23.jpeg\" width=\"1054\" height=\"1492\" alt=\"Despedida\" />\n<figcaption class=\"figcaption\"><span class=\"author\">Inma Rodríguez</span>. <span class=\"license\"><span class=\"sep\">(</span><span class=\"custom-license\">Dominio público</span><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mown4luu-gxbzzhcbi</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>NODO FINAL DE CRÉDITOS</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>NODO FINAL DE CRÉDITOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>NODO FINAL DE CRÉDITOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mown4luu-gxbzzhcbi</odePageId>
+      <odeBlockId>block-1778175445002-i3oau7dig</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mown4luu-gxbzzhcbi</odePageId>
+          <odeBlockId>block-1778175445002-i3oau7dig</odeBlockId>
+          <odeIdeviceId>idevice-1778175445001-e9ounsr2e</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">GUARDIANES DEL PLANETA</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Vamos a realizar con el alumnado de 5º de Educación Primaria un proyecto "GUARDIANES DEL PLANETA".
+Con este proyecto se pretende que el alumnado tome conciencia sobre el cuidado del medio ambiente y sepa actuar para mejorarlo.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Inma Rodríguez</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
